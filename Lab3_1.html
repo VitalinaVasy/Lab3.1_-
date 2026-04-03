@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Таблиця 5x5</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 500px;
+            height: 300px;
+        }
+
+        td, th {
+            border: 7px dotted blue; /* межі */
+            text-align: center;
+        }
+
+        /* Лінійний градієнт */
+        .linear {
+            background: linear-gradient(to right, red, yellow);
+        }
+
+        /* Радіальний градієнт */
+        .radial {
+            background: radial-gradient(circle, lightblue, darkblue);
+        }
+
+        /* Довільні кольори */
+        .color1 { background-color: lightgreen; }
+        .color2 { background-color: pink; }
+        .color3 { background-color: orange; }
+    </style>
+</head>
+<body>
+
+<h2>Таблиця 5x5 (Варіант №2)</h2>
+
+<table>
+    <!-- Заголовки -->
+    <tr>
+        <th>1</th>
+        <th>2</th>
+        <th>3</th>
+        <th>4</th>
+        <th>5</th>
+    </tr>
+
+    <!-- Рядок 1 -->
+    <tr>
+        <td class="linear">A1</td>
+        <td class="color1">A2</td>
+        <td class="color2">A3</td>
+        <td class="color3">A4</td>
+        <td rowspan="5" class="radial">Об'єднання рядків<br>5(1-5)</td>
+    </tr>
+
+    <!-- Рядок 2 -->
+    <tr>
+        <td>B1</td>
+        <td>B2</td>
+        <td>B3</td>
+        <td>B4</td>
+    </tr>
+
+    <!-- Рядок 3 -->
+    <tr>
+        <td>C1</td>
+        <td>C2</td>
+        <td>C3</td>
+        <td>C4</td>
+    </tr>
+
+    <!-- Рядок 4 (об'єднання стовпців 2-4) -->
+    <tr>
+        <td>D1</td>
+        <td colspan="3" class="color1">
+            Об'єднання стовпців 4(2-4)
+        </td>
+    </tr>
+
+    <!-- Рядок 5 -->
+    <tr>
+        <td>E1</td>
+        <td>E2</td>
+        <td>E3</td>
+        <td>E4</td>
+    </tr>
+
+</table>
+
+</body>
+</html>
